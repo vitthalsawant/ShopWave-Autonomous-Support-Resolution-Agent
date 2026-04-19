@@ -1,0 +1,10 @@
+[
+  {"kb_id":"KB001","title":"Refund Window","content":"Refunds are allowed within 30 days of delivery for eligible products."},
+  {"kb_id":"KB002","title":"Damaged Item Policy","content":"If an item arrives damaged, customer can request replacement or refund with photo evidence."},
+  {"kb_id":"KB003","title":"Shipping Delays","content":"If order is delayed beyond SLA, agent can issue apology and shipping credit."},
+  {"kb_id":"KB004","title":"VIP Handling","content":"VIP customers should be prioritized and escalated faster for unresolved issues."},
+  {"kb_id":"KB005","title":"Warranty Basics","content":"Warranty periods vary by product and are listed on product metadata."},
+  {"kb_id":"KB006","title":"Chargeback and Fraud","content":"Potential fraud, legal, or chargeback claims must be escalated immediately."},
+  {"kb_id":"KB007","title":"Pending Order Cancellation","content":"Pending orders can be cancelled and refunded before shipment."},
+  {"kb_id":"KB008","title":"Human Handoff","content":"If customer asks for human support, escalate ticket with full summary."}
+]

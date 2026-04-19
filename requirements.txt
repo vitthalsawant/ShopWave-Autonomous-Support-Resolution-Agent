@@ -1,0 +1,8 @@
+google-generativeai
+pymongo
+motor
+python-dotenv
+pydantic
+pytest
+fastapi
+uvicorn
